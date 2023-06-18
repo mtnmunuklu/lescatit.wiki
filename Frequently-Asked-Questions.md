@@ -40,9 +40,6 @@ A: Lescatit is designed to provide near real-time categorization capabilities. H
 ### Q: How can I contribute to the development of Lescatit?
 A: Contributions to Lescatit are welcome! You can contribute by submitting bug reports, suggesting new features, or even creating pull requests. Refer to the Contributing Guidelines in the project repository for more details.
 
-### Q: Where can I find community support for Lescatit?
-A: You can join the official Lescatit community forum, where you can interact with other users, ask questions, and share your experiences. Additionally, the project maintainers are active on the forum and can provide assistance.
-
 ### Q: Can I integrate Lescatit with other systems or tools?
 A: Yes, Lescatit provides APIs that allow integration with other systems or tools. You can utilize the API endpoints to fetch categorized URLs, retrieve classification models, or update URL categories programmatically.
 
