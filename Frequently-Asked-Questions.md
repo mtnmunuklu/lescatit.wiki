@@ -43,3 +43,9 @@ A: Contributions to Lescatit are welcome! You can contribute by submitting bug r
 ### Q: Can I integrate Lescatit with other systems or tools?
 A: Yes, Lescatit provides APIs that allow integration with other systems or tools. You can utilize the API endpoints to fetch categorized URLs, retrieve classification models, or update URL categories programmatically.
 
+### Q: Where can I find community support for Lescatit?
+
+A: You can find community support for Lescatit through the GitHub Discussions feature. The Lescatit GitHub repository hosts discussions where you can engage with other users, ask questions, and share your experiences. The project maintainers and the community actively participate in these discussions and provide assistance to users.
+
+To access the discussions, visit the [Lescatit GitHub Discussions](https://github.com/mtnmunuklu/lescatit/discussions) page. You can browse through existing discussions or start a new one to seek help or share your insights. This is a valuable resource to connect with the Lescatit community and get support for any questions or issues you may have.
+
